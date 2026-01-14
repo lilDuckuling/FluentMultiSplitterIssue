@@ -1,0 +1,35 @@
+﻿button {
+    background-color: #f0f0f0;
+    border-color: white;
+    border-style: solid;
+    box-shadow: none;
+}
+
+    button:hover, .btn-no-border:hover {
+        border-color: dodgerblue;
+        border-style: solid;
+    }
+
+    button:focus {
+        background-color: #b9d1ea;
+    }
+
+    button:disabled {
+        border-color: white;
+    }
+
+.text-small {
+    font-size: small;
+}
+
+.right-side * {
+    font-family: Consolas;
+}
+
+.default-font * {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+td, .wrap-char {
+    word-wrap: anywhere;
+}

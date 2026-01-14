@@ -1,0 +1,114 @@
+﻿@page "/"
+@using Microsoft.FluentUI.AspNetCore.Components
+
+<PageTitle>Home</PageTitle>
+<FluentMultiSplitter>
+    <FluentMultiSplitterPane Class="d-flex flex-column right-side" Size="70%" Min="10%" Style="background-color: #f0f0f0;">
+        <FluentMultiSplitter Orientation="Microsoft.FluentUI.AspNetCore.Components.Orientation.Vertical" Style="--fluent-multi-splitter-background-color: #f0f0f0">
+            <FluentMultiSplitterPane Class="d-flex" Min="12%" Size="13%" Max="85%" Collapsible="true">
+                <div style="width: 100%; height: 100%">
+                    <FluentMultiSplitter Style="--fluent-multi-splitter-background-color: #f0f0f0">
+                        <FluentMultiSplitterPane Style="background-color: white; overflow-y:auto" Size="99%">
+                            <table class="pane-content">
+                                <tr>
+                                    <th class="wrap-char" style="background-color: #dcdcdc; font-weight: normal; vertical-align: central;">Patient</th>
+                                    <td class="ps-2 pt-0" style="color: blue; font-size: 1.5rem">
+                                        <span style="background-color: pink;">TEST</span> test, <span style="font-size: 0.9rem;">date</span> info
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="wrap-char" style="background-color: #dcdcdc; font-weight: normal; vertical-align: text-top;">address</th>
+                                    <td class="ps-2">
+                                        test street
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="wrap-char" style="background-color: #dcdcdc; font-weight: normal; vertical-align: text-top;">title</th>
+                                    <td class="ps-2">
+                                        <span style="background-color: #ffffb7">content</span> <span style="background-color: pink">content</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </FluentMultiSplitterPane>
+                        <FluentMultiSplitterPane Style="background-color: white; overflow-y:auto" Size="1%">
+                            <div class="pane-content"></div>
+                        </FluentMultiSplitterPane>
+                    </FluentMultiSplitter>
+                </div>
+            </FluentMultiSplitterPane>
+            <FluentMultiSplitterPane Class="d-flex" Style="background-color: #f0f0f0" Size="30%" Max="73%" Collapsible="true">
+                <div style="width: 100%; height: 100%">
+                    <FluentMultiSplitter Style="--fluent-multi-splitter-background-color: #f0f0f0">
+                        <FluentMultiSplitterPane Style="background-color: white; overflow-y:auto;" Size="70%">
+                            <table class="pane-content">
+                                <tr>
+                                    <th class="pe-4" style="background-color: #dcdcdc; font-weight: normal; vertical-align: text-top;">title</th>
+                                    <td class="ps-2">
+                                        content
+                                    </td>
+                                </tr>
+                            </table>
+                        </FluentMultiSplitterPane>
+                        <FluentMultiSplitterPane Style="background-color: white; overflow-y:auto;" Size="30%">
+                            <table class="pane-content">
+                                <tr>
+                                    <th class="pe-2" style="background-color: lightcyan; font-weight: normal; border-color: white; border-bottom-width: 1px; vertical-align: text-top;">title</th>
+                                    <td class="ps-2">
+                                        content
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="pe-2" style="background-color: lightcyan; font-weight: normal; border-color: white; border-bottom-width: 1px; vertical-align: text-top;">title</th>
+                                    <td class="ps-2">
+                                        content
+                                    </td>
+                                </tr>
+                            </table>
+                        </FluentMultiSplitterPane>
+                    </FluentMultiSplitter>
+                </div>
+            </FluentMultiSplitterPane>
+
+            <FluentMultiSplitterPane Id="mainGridContainer" Class="d-flex flex-column" Min="15%" Size="57%" Style="min-height: 15%;">
+                <div class="d-flex btn-group-sm text-small ps-1 mb-1 flex-shrink-0" style="background-color: #f0f0f0; white-space: nowrap;" role="group">
+                    <button type="button">!</button>
+                    <button type="button">01.2022</button>
+                    <button type="button">
+                        08.2022
+                    </button>
+                </div>
+                <div>C1FlexGrid</div>
+                <div class="d-flex ps-1 pt-1 pb-1 text-small align-items-center flex-shrink-0 default-font" style="position: relative; bottom: 0; background-color: #f0f0f0; min-height: 2%; overflow-x:auto">
+                    <div class="pe-0 ps-0 flex-shrink-0" style="width: 8rem;">
+                        <InputDate id="inputDate" @bind-Value="inputDate" Type="InputDateType.Date"></InputDate>
+                    </div>
+                    <div class="ps-0 pe-0 flex-shrink-0" style="width: 4rem">
+                        <label for="enter" class="col-form-label text-end" style="width: 100%">Enter:</label>
+                    </div>
+                    <div class="ps-1 pe-0 flex-shrink-0" style="width: 2rem;">
+                        <InputText class="form-control p-0" style="width: 100%" id="enter" @bind-Value="inputText"></InputText>
+                    </div>
+                    <div class="ps-1 pe-0 flex-shrink-0" style="width: 9rem;">
+                        <InputText class="form-control p-0" style=" width: 100%" @bind-Value="inputText"></InputText>
+                    </div>
+                    <div class="d-flex ps-1 btn-group-sm flex-shrink-0" role="group">
+                        <button type="button">X</button>
+                        <button type="button">?</button>
+                        <button type="button">P</button>
+                        <button type="button">all</button>
+                        <button type="button">1</button>
+                        <button type="button">2</button>
+                        <button type="button">3</button>
+                        <button type="button">4</button>
+                        <button type="button">5</button>
+                        <button type="button">6</button>
+                        <button type="button">btn</button>
+                        <button type="button">btn</button>
+                        <button type="button">btn</button>
+                        <button type="button">btn</button>
+                    </div>
+                </div>
+            </FluentMultiSplitterPane>
+        </FluentMultiSplitter>
+    </FluentMultiSplitterPane>
+</FluentMultiSplitter>

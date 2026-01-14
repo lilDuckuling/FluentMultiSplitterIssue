@@ -1,0 +1,35 @@
+button[b-b1f432i8a6] {
+    background-color: #f0f0f0;
+    border-color: white;
+    border-style: solid;
+    box-shadow: none;
+}
+
+    button:hover[b-b1f432i8a6], .btn-no-border:hover[b-b1f432i8a6] {
+        border-color: dodgerblue;
+        border-style: solid;
+    }
+
+    button:focus[b-b1f432i8a6] {
+        background-color: #b9d1ea;
+    }
+
+    button:disabled[b-b1f432i8a6] {
+        border-color: white;
+    }
+
+.text-small[b-b1f432i8a6] {
+    font-size: small;
+}
+
+.right-side *[b-b1f432i8a6] {
+    font-family: Consolas;
+}
+
+.default-font *[b-b1f432i8a6] {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+td[b-b1f432i8a6], .wrap-char[b-b1f432i8a6] {
+    word-wrap: anywhere;
+}
